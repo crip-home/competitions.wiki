@@ -56,7 +56,7 @@ overall creat posts -> view only personal posts
 1. view posts in personal posts;
 
 
-only personal posts can:
+**only personal posts can:**
 
 1. sort by day;
 1. sort by alphabe;
