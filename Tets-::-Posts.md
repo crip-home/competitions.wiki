@@ -20,9 +20,9 @@ overall create posts & view all posts
 1. Go to list of all posts;
 2. Push create new post link;
 3. Fill form crate form:
-- Enter in to image field: 'image';
-- Enter title field: 'a';
-- Enter bodyfield: 'Body'
+    * Enter in to image field: 'image';
+    * Enter title field: 'a';
+    * Enter bodyfield: 'Body'
 1. publish_at;
 1. text;
 1. status;
