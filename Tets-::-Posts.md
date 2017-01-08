@@ -1,17 +1,21 @@
-# POST FORM
+## POST FORM
 
-images -> title -> day_when_published -> Text -> post_status
+images
+title
+day_when_published
+Text
+post_status
 
-## SUPER ADMIN
+### SUPER ADMIN
 
-can all->
-(edit web site -> 
-creat new categories/post/status/page/... ->
+overall can all
+(edit web site;
+creat new categories/post/status/page/...;
 see all posts/categories/users_info/...)
 
-## MANAGER(special person)
+### MANAGER(special person)
 
-create posts -> see all posts
+overall create posts -> see all posts
 
 all posts ->
 create ->
@@ -30,7 +34,7 @@ check post_status ->
 save again ->
 see posts in all posts ->
 
-## USER(judge & trainer)
+### USER(judge & trainer)
 
 creat posts -> see only personal posts
 
