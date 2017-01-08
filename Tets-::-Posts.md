@@ -23,12 +23,12 @@ Overall create posts & view all posts.
     * Enter languages: '';
 1. Save information.
 1. Error in 3 point, enter not correct data.
-1. Enter in to image field: '../post/images.jpg';
-1. Enter title field: 'PostName';
-1. Enter publish at: '21.02.2017';
-1. Enter bodyfield: 'This post include interestigs facts about sports';
-1. Enter status: 'Published';
-1. Enter languages: 'EN';
+    * Enter in to image field: '../post/images.jpg';
+    * Enter title field: 'PostName';
+    * Enter publish at: '2017-02-10';
+    * Enter bodyfield: 'This post include interestigs facts about sports';
+    * Enter status: 'Published';
+    * Enter languages: 'EN';
 1. Save again information;
 1. View post to list of all posts;
 
