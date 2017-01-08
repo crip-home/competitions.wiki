@@ -18,7 +18,7 @@ view all posts/categories/users_info/...)
 overall create posts & view all posts
 
 1. all posts;
-1. create;
+1. create new post;
 1. image;
 1. title;
 1. publish_at;
@@ -26,13 +26,13 @@ overall create posts & view all posts
 1. status;
 1. save;
 1. error, data not correct;
-1. check images lenght;
+1. check image lenght;
 1. check correct title;
 1. check correct publish_at;
 1. check text;
 1. check status;
 1. save again;
-1. view posts in all posts;
+1. view post in all posts;
 
 **all posts can:**
 
@@ -43,7 +43,7 @@ overall create posts & view all posts
 overall creat posts & view only personal posts
 
 1. personal posts;
-1. create;
+1. create new post;
 1. image;
 1. title;
 1. publish_at;
@@ -51,13 +51,13 @@ overall creat posts & view only personal posts
 1. status;
 1. save;
 1. error, data not correct;
-1. check images lenght;
+1. check image lenght;
 1. check correct title;
 1. check correct publish_at;
 1. check text;
 1. check status;
-1. save again;
-1. view posts in personal posts;
+1. save post again;
+1. view post in personal posts;
 
 
 **only personal posts can:**
