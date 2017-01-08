@@ -1,16 +1,16 @@
 ## POST FORM
 
-* images;
+* image;
 * title(3:255);
-* day_when_published;
-* Text;
-* post_status;
+* publish_at;
+* body;
+* status;
 
 ### SUPER ADMIN
 
 overall can all
 (edit web site;
-creat new categories/post/status/page/...;
+create new categories/post/status/page/...;
 view all posts/categories/users_info/...)
 
 ### MANAGER(special person)
