@@ -11,7 +11,7 @@
 overall can all
 (edit web site;
 creat new categories/post/status/page/...;
-see all posts/categories/users_info/...)
+view all posts/categories/users_info/...)
 
 ### MANAGER(special person)
 
@@ -33,6 +33,11 @@ overall create posts -> view all posts
 1. check post_status;
 1. save again;
 1. view posts in all posts;
+
+**all posts can:**
+
+1. sort by day;
+1. sort by alphabe;
 
 ### USER(judge & trainer)
 
