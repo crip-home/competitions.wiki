@@ -14,12 +14,12 @@ Overall create posts & view all posts.
 1. Log in as user: 'post.manager@crip.lv';
 1. Go to list of all posts;
 1. Push create new post link;
-1. Fill form create form:
-    * Enter in to image field: 'image';
+1. Fill create form:
     * Enter title field: 'Aa';
-    * Enter publish at: '';
+    * Enter in to image field: 'image';
     * Enter bodyfield: '';
     * Enter status: '';
+    * Enter publish at: '';
     * Enter languages: '';
 1. Save information.
 1. Error in 3 point, enter not correct data.
@@ -34,26 +34,25 @@ Overall create posts & view all posts.
 
 ### Post creater
 
-overall creat posts & view only personal posts
+Overall creat posts & view only personal posts
 
-1. personal posts;
-1. create new post;
-1. image;
-1. title;
-1. publish_at;
-1. text;
-1. status;
-1. save;
-1. error, data not correct;
-1. check image lenght;
-1. check correct title;
-1. check correct publish_at;
-1. check text;
-1. check status;
-1. save post again;
-1. view post in personal posts;
-
-
-**only personal posts can:**
-
-1. sort by day;
+1. Log in as creater user;
+1. Go to list of posts. List is empty now.
+1. Push create new post link;
+1. Fill create form:
+    * Enter title field: 'bb';
+    * Enter in to image field: 'picture';
+    * Enter bodyfield: '';
+    * Enter status: '';
+    * Enter publish at: '';
+    * Enter languages: '';
+1. Save information.
+1. Error in 3 point, enter not correct data.
+    * Enter in to image field: '../post/images.jpg';
+    * Enter title field: 'FirstPostName';
+    * Enter publish at: '2017-01-29';
+    * Enter bodyfield: 'This is my first post.';
+    * Enter status: 'Published';
+    * Enter languages: 'LV';
+1. Save again information;
+1. View post to list of personal posts; It;s first creater post  in this web application.
