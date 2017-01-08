@@ -17,7 +17,7 @@ Overall create posts & view all posts.
 1. Fill create form:
     * Enter title field: 'Aa';
     * Enter in to image field: 'image';
-    * Enter bodyfield: '';
+    * Enter body field: '';
     * Enter status: '';
     * Enter publish at: '';
     * Enter languages: '';
