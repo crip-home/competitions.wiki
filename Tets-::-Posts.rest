@@ -2,7 +2,7 @@
 
 * image; (link)
 * title(3:255);
-* publish_at; 
+* publish_at; (date)
 * body; 4gb 
 * status;(draft, pendig, private, published, trash)
 * language; (LV; EN)
