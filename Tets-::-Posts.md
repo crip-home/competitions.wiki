@@ -1,25 +1,20 @@
 ## POST FORM
 
-* image; (link)
-* title(3:255);
-* publish_at; (date)
-* body; 4gb 
-* status;(draft, pendig, private, published, trash)
-* language; (LV; EN)
-### SUPER ADMIN
+* title (3:255);
+* image (link);
+* body;
+* status (draft, pendig, private, published, trash);
+* publish_at (date-2017-01-24);
+* language (LV; EN);
 
-overall can all:
-*  edit web site;
-*  create new categories/post/status/page/...;
-*  view all posts/categories/users_info/...
-
-### MANAGER(special person)
+### Manager post creat form
 
 Overall create posts & view all posts.
 
+1. Log in as user: 'post.manager@crip.lv';
 1. Go to list of all posts;
-2. Push create new post link;
-3. Fill form create form:
+1. Push create new post link;
+1. Fill form create form:
     * Enter in to image field: 'image';
     * Enter title field: 'Aa';
     * Enter publish at: '';
@@ -32,16 +27,12 @@ Overall create posts & view all posts.
 1. Enter title field: 'PostName';
 1. Enter publish at: '21.02.2017';
 1. Enter bodyfield: 'This post include interestigs facts about sports';
-1. Enter status: 'draft/pendig/private/published/trash';
-1. Enter languages: 'LV/EN';
-1. save again information;
+1. Enter status: 'Published';
+1. Enter languages: 'EN';
+1. Save again information;
 1. View post to list of all posts;
 
-**All posts can:**
-
-1. sort by day;
-
-### USER(judge & trainer)
+### Post creater
 
 overall creat posts & view only personal posts
 
